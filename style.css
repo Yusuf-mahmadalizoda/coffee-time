@@ -1,0 +1,174 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #F5EBDD;
+    color: #2C1810;
+}
+
+header {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background-color: #2C1810;
+    color: #FFFFFF;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav {
+    color: #FFFFFF;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 16px;
+}
+
+nav a {
+    color: #FFFFFF;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 16px;
+}
+
+#Home {
+    background-color: #A67C52;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 100px 20px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image: linear-gradient(
+    rgba(0, 0, 0, 0.6),
+    rgba(0, 0, 0, 0.6)
+), url("images/hero");
+}
+
+#Home a:hover {
+    background-color: #A67C52;
+    transform: scale(1.05);
+}
+
+#Home h2 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+#Home a {
+    background-color: #2C1810;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    display: inline-block;
+    margin-top: 20px;
+    transition: 0.3s;;
+}
+
+#About {
+    padding: 80px 20px;
+    text-align: center;
+    background-color: #F5EBDD;
+}
+
+#About h2 {
+    font-size: 36px;
+    color: #2C1810;
+    margin-bottom: 25px;
+}
+
+#About p {
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 700px;
+    margin: 10px auto;
+}
+
+#Menu {
+    padding: 80px 20px;
+    text-align: center;
+    background-color: #EAD9C5;
+}
+
+.coffee-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.coffee-card {
+    background-color: #FFFFFF;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: 0.3s ease;
+}
+
+.coffee-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+#Contact {
+    background-color: #2C1810;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+#Contact h2 {
+    font-size: 36px;
+    margin-bottom: 25px;
+}
+
+#Contact p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+footer {
+    background-color: #21120C;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+footer h3 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+footer a {
+    color: #D7B38C;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 16px;
+}
+
+.coffee-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+@media (max-width: 768px) {
+
+    .coffee-grid {
+        grid-template-columns: 1fr;
+    }
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    #Home h2 {
+        font-size: 28px;
+    }
+
+}
